@@ -10,7 +10,7 @@ const REPO = "yasserstudio/gpc";
  * Default GPC CLI version the action ships against. Bump this (and PINNED_CHECKSUMS)
  * when cutting an action release that targets a newer GPC. Overridable via `gpc-version`.
  */
-export const DEFAULT_GPC_VERSION = "1.2.1";
+export const DEFAULT_GPC_VERSION = "1.3.0";
 
 /**
  * Known-good SHA-256 digests for DEFAULT_GPC_VERSION, committed to this repo. These are
@@ -19,6 +19,13 @@ export const DEFAULT_GPC_VERSION = "1.2.1";
  * to release-provided checksums with a warning.
  */
 export const PINNED_CHECKSUMS: Record<string, Record<string, string>> = {
+  "1.3.0": {
+    "gpc-darwin-arm64": "9f02a139d0103d47c477059347e52a665158da27a152c261d3ed1c87c5ec1399",
+    "gpc-darwin-x64": "b4ba1ebf89b17ea6237deb1d272d34becd9adffc2afcd86dac8c9d5c3eaa7022",
+    "gpc-linux-arm64": "422ed50f45efb35aefea59c4e1a7c2f4c4b96fba0c789e8e5851a098ed7f56c4",
+    "gpc-linux-x64": "92d568b66db188d37d1047a18514abfbbb32cfcbc89805e35d9b362dc92e2929",
+    "gpc-windows-x64.exe": "17f629fa6b0d47aa614f693954359f902866d56b0fb9229aab5ca8c44d777e84",
+  },
   "1.2.1": {
     "gpc-darwin-arm64": "afb7ef0a7375861d05f1dea4c050f4fc313875cafc88487d27793da767762865",
     "gpc-darwin-x64": "db081d78c24150417463404c0d1ed28cfdc009f5f5b9611a7ce2ecb23a6b0a71",
